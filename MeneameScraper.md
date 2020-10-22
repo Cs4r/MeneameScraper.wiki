@@ -4,7 +4,7 @@ Se ha elegido hacer web scraping al sitio web http://meneame.net, que resulta se
 
 Según [Wikipedia](https://es.wikipedia.org/wiki/Men%C3%A9ame): 
 
-_"Menéame es un sitio web y red social basado en la participación comunitaria en el que los usuarios registrados envían noticias que los demás usuarios del sitio (registrados o no) pueden votar, promoviendo las más votadas a la página principal (portada) mediante la aplicación de un algoritmo que unifica varios parámetros en un único valor numérico que denomina internamente «karma».​ Al igual que [https://es.wikipedia.org/wiki/Digg](Digg), del cual es una traducción modificada, Menéame combina marcadores sociales, el blogging y la sindicación con un sistema de publicación sin editores."_
+_"Menéame es un sitio web y red social basado en la participación comunitaria en el que los usuarios registrados envían noticias que los demás usuarios del sitio (registrados o no) pueden votar, promoviendo las más votadas a la página principal (portada) mediante la aplicación de un algoritmo que unifica varios parámetros en un único valor numérico que denomina internamente «karma».​ Al igual que [Digg](https://digg.com/), del cual es una traducción modificada, Menéame combina marcadores sociales, el blogging y la sindicación con un sistema de publicación sin editores."_
 
 En su portada, Menéame proporciona una lista de noticias de actualidad que han sido votadas por sus usuarios. Cada noticia dispone de información interesante como puede ser el título, sus etiquetas, su categoría o su fuente.
 
