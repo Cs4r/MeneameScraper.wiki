@@ -39,3 +39,8 @@ La licencia que hemos escogido es la [Creative Commons BY-NC-SA 4](https://creat
 2. Permitimos que se adapte y transforme el dataset para cualquier propósito, incluso comercial
 3. Queremos que se nos atribuya la autoría y que se nos de crédito de manera adecuada, obligando a que las nuevas distribuciones de este dataset contengan un enlace a la licencia e indiquen los cambios que se hayan realizado
 4. Queremos que cualquier transformación o modificación del dataset se distribuya bajo la misma licencia
+
+## 9. Autores
+
+* César Aguilera Padilla
+* Daniel Velasco Torre
