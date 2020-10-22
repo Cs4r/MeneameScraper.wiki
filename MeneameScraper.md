@@ -33,7 +33,7 @@ Cada uno de los ítems anteriores se corresponde con una columna para cada notic
 
 ## 8. Licencia
 
-La licencia que hemos escogido es la Creative Commons BY-NC-SA 4. Entre otras, por que:
+La licencia que hemos escogido es la [Creative Commons BY-NC-SA 4](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es_ES). Entre otras, por que:
 
 1. Queremos que el dataset se pueda compartir, copiar y distribuir en cualquier medio o formato
 2. Permitimos que se adapte y transforme el dataset para cualquier propósito, incluso comercial
