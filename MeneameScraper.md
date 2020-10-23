@@ -36,7 +36,7 @@ Cada uno de los ítems anteriores se corresponde con una columna para cada notic
 La siguientes imagenes muestran los valores mas caracteristicos de un dataset generado con MeneameScraper conteniendo 150 noticias extraidas entre las fechas 2020-10-17 y 2020-10-20. Se recuerda al lector que los graficos pueden ser obtenidos directamente con el programa usando la opcion "-g".
 
 Comenzamos mostrando los histogramas de los atributos numericos de nuestro dataset de ejemplo.
-![](C:\Users\Dani\OneDrive - Universitat Oberta de Catalunya\UOC\TCVD\PRA\Numericos.png)
+![Numericos](https://user-images.githubusercontent.com/52342518/97019959-43440e80-1551-11eb-8cd4-56b18e77def1.png)
 
 ## 8. Licencia
 
