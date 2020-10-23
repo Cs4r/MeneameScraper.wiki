@@ -44,6 +44,25 @@ Para los valores categoricos tambien mostramos la frecuencia de cada uno de ello
 Finalmente podemos hacer un análisis de la diferencia en tiempo entre cuando la noticia ha sido enviada por el colaborador y cuando se ha publicado. Donde se puede ver que la mayoria de noticias de publican entre 0 y 5 horas desde que se reciben.
 ![DiffTime](https://user-images.githubusercontent.com/52342518/97020101-6ff82600-1551-11eb-9f9e-76deed507b92.png)
 
+## 5. Contenido
+
+El dataset que se da como ejemplo contiene 150 instancias de noticias de las cuales se han extraido los siguientes campos (tal y como se explica en el punto 3):
+
+•	Title: Titulo de la noticia (String)
+•	Paragraph: Parrafo donde se resume la noticia (String)	
+•	Tags: tags separados por comas (,) relacionados con la noticia (String)	
+•	Votes: Número absoluto de votos positivos de la noticia (Integer)
+•	down-votes: Número absoluto de votos negativos de la noticia (Integer)
+•	clicks: Número absoluto de clicks hacia la noticia (Integer)
+•	comments: Número absoluto de comentarios en la noticia (Integer)	
+•	sent-date: Fecha de envío de la noticia por el colaborador (String)
+•	pub-date: Fecha de publicación de la noticia (String)	
+•	category: etiqueta única indicando la categoría de la noticia (String)
+•	karma: numero de karma acumulado por la noticia en relación a las personas que han votado (Integer)
+•	source: Fuente de la noticia (String)
+
+Para ello se han listado todas las URLs de las noticias comprendidas en las fechas dadas como atributo (17-10-2020 y 20-10-2020) y de cada una de ella se ha obtenido su contenido mediante web scraping.
+
 ## 8. Licencia
 
 La licencia que hemos escogido es la [Creative Commons BY-NC-SA 4](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es_ES). Entre otras, por que:
