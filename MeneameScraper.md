@@ -38,6 +38,12 @@ La siguientes imagenes muestran los valores mas caracteristicos de un dataset ge
 Comenzamos mostrando los histogramas de los atributos numericos de nuestro dataset de ejemplo.
 ![Numericos](https://user-images.githubusercontent.com/52342518/97019959-43440e80-1551-11eb-8cd4-56b18e77def1.png)
 
+Categoricos
+![categoricos](https://user-images.githubusercontent.com/52342518/97020036-5b1b9280-1551-11eb-8ee8-8eb134488a8c.png)
+
+Diff time
+![DiffTime](https://user-images.githubusercontent.com/52342518/97020101-6ff82600-1551-11eb-9f9e-76deed507b92.png)
+
 ## 8. Licencia
 
 La licencia que hemos escogido es la [Creative Commons BY-NC-SA 4](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es_ES). Entre otras, por que:
