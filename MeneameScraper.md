@@ -35,13 +35,13 @@ Cada uno de los ítems anteriores se corresponde con una columna para cada notic
 
 La siguientes imagenes muestran los valores mas caracteristicos de un dataset generado con MeneameScraper conteniendo 150 noticias extraidas entre las fechas 2020-10-17 y 2020-10-20. Se recuerda al lector que los graficos pueden ser obtenidos directamente con el programa usando la opcion "-g".
 
-Comenzamos mostrando los histogramas de los atributos numericos de nuestro dataset de ejemplo.
+Comenzamos mostrando los histogramas de los atributos numericos de nuestro dataset de ejemplo.En ellos vemos como para un numero no muy grande de noticias (150) los histogramas muestran distribuciones tendiendo a normales, lo cual indica que valores como votos negativos, postivos, numero de comentarios etc suelen tener valores similares en torno a una media para todas las noticias.
 ![Numericos](https://user-images.githubusercontent.com/52342518/97019959-43440e80-1551-11eb-8cd4-56b18e77def1.png)
 
-Categoricos
+Para los valores categoricos tambien mostramos la frecuencia de cada uno de ellos ( o los mas frecuentes). En este caso tambien se puede destacar como la categoria actualidad es claramente la mas usada, seguida de cultura y política. En cuanto a las fuentes, vemos como hay infinidad y las noticias se distribuyen bastante entre ellas.
 ![categoricos](https://user-images.githubusercontent.com/52342518/97020036-5b1b9280-1551-11eb-8ee8-8eb134488a8c.png)
 
-Diff time
+Finalmente podemos hacer un análisis de la diferencia en tiempo entre cuando la noticia ha sido enviada por el colaborador y cuando se ha publicado. Donde se puede ver que la mayoria de noticias de publican entre 0 y 5 horas desde que se reciben.
 ![DiffTime](https://user-images.githubusercontent.com/52342518/97020101-6ff82600-1551-11eb-9f9e-76deed507b92.png)
 
 ## 8. Licencia
