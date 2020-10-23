@@ -67,9 +67,9 @@ Para ello se han listado todas las URLs de las noticias comprendidas en las fech
 
 ## 7. Inspiración
 
-El analisis de los datos de una pagina tan conocida como Meneame.net puede proveer de un flujo constante de informacion y conocimiento sobre como la sociedad acepta o rechaza ciertas noticias, Meneame.net además de contener todo tipo de noticias y actual como un concentrador de todo tipo de fuentes de informacion, permite una iteraccion con el usuario final (lector) que puede interactuar con la noticia y con el resto de lectores. Esto permitiria por ejemplo extrarer datos muy concretos de noticias con determinadas etiquetas como por ejemplo politica.
+El analisis de los datos de una pagina tan conocida como Meneame.net puede proveer de un flujo constante de informacion y conocimiento sobre como la sociedad acepta o rechaza ciertas noticias, Meneame.net además de contener todo tipo de noticias y actual como un concentrador de todo tipo de fuentes de informacion, permite una iteraccion con el usuario final (lector) que puede interactuar con la noticia y con el resto de lectores. Esto permitiría por ejemplo extrarer datos muy concretos de noticias con determinadas etiquetas como por ejemplo politica y realizar perfiles de tipo de lectores o predecir que clases de noticias se valoran mas de un medio con respecto a otro.
 
-De los datos que se pueden obtener mediante nuestra aplicacion de web scrapping se podria extraer la siguiente informacion:
+Como ejemplo, de los datos obtenidos mediante nuestra aplicacion de web scrapping se podria extraer la siguiente informacion:
 * ¿Cual es la tematica mas/menos valorada de noticias?
 * ¿Cual es la tematica que mas hace interactuar al usuario? 
 * ¿Cual atrae mas al usuario? ¿Cual tiene mas clicks?
