@@ -35,13 +35,13 @@ Cada uno de los ítems anteriores se corresponde con una columna para cada notic
 
 La siguientes imagenes muestran los valores mas caracteristicos de un dataset generado con MeneameScraper conteniendo 150 noticias extraidas entre las fechas 2020-10-17 y 2020-10-20. Se recuerda al lector que los graficos pueden ser obtenidos directamente con el programa usando la opcion "-g".
 
-Comenzamos mostrando los histogramas de los atributos numericos de nuestro dataset de ejemplo.En ellos vemos como para un numero no muy grande de noticias (150) los histogramas muestran distribuciones tendiendo a normales, lo cual indica que valores como votos negativos, postivos, numero de comentarios etc suelen tener valores similares en torno a una media para todas las noticias.
+Comenzamos mostrando los histogramas de los atributos numericos de nuestro dataset de ejemplo.En ellos vemos como para un número no muy grande de noticias (150) los histogramas muestran distribuciones tendiendo a normales, lo cual indica que valores como votos negativos, postivos, número de comentarios etc suelen tener valores similares en torno a una media para todas las noticias.
 ![Numericos](https://user-images.githubusercontent.com/52342518/97019959-43440e80-1551-11eb-8cd4-56b18e77def1.png)
 
-Para los valores categoricos tambien mostramos la frecuencia de cada uno de ellos ( o los mas frecuentes). En este caso tambien se puede destacar como la categoria actualidad es claramente la mas usada, seguida de cultura y política. En cuanto a las fuentes, vemos como hay infinidad y las noticias se distribuyen bastante entre ellas.
+Para los valores categóricos tambien mostramos la frecuencia de cada uno de ellos ( o los mas frecuentes). En este caso también se puede destacar como la categoría actualidad es claramente la mas usada, seguida de cultura y política. En cuanto a las fuentes, vemos como hay infinidad y las noticias se distribuyen bastante entre ellas.
 ![categoricos](https://user-images.githubusercontent.com/52342518/97020036-5b1b9280-1551-11eb-8ee8-8eb134488a8c.png)
 
-Finalmente podemos hacer un análisis de la diferencia en tiempo entre cuando la noticia ha sido enviada por el colaborador y cuando se ha publicado. Donde se puede ver que la mayoria de noticias de publican entre 0 y 5 horas desde que se reciben.
+Finalmente, podemos hacer un análisis de la diferencia en tiempo entre cuando la noticia ha sido enviada por el colaborador y cuando se ha publicado. Donde se puede ver que la mayoría de noticias de publican entre 0 y 5 horas desde que se reciben.
 ![DiffTime](https://user-images.githubusercontent.com/52342518/97020101-6ff82600-1551-11eb-9f9e-76deed507b92.png)
 
 ## 5. Contenido
@@ -66,15 +66,14 @@ Para ello se han listado todas las URLs de las noticias comprendidas en las fech
 ## 6. Agradecimientos
 
 ## 7. Inspiración
+El análisis de los datos de una página tan conocida como Meneame.net puede proveer de un flujo constante de información y conocimiento sobre como la sociedad acepta o rechaza ciertas noticias, Meneame.net además de contener todo tipo de noticias y actual como un concentrador de todo tipo de fuentes de información, permite una interacción con el usuario final (lector) que puede interactuar con la noticia y con el resto de lectores. Esto permitiría por ejemplo extraer datos muy concretos de noticias con determinadas etiquetas como por ejemplo política y realizar perfiles de tipo de lectores o predecir que clases de noticias se valoran más de un medio con respecto a otro.
 
-El analisis de los datos de una pagina tan conocida como Meneame.net puede proveer de un flujo constante de informacion y conocimiento sobre como la sociedad acepta o rechaza ciertas noticias, Meneame.net además de contener todo tipo de noticias y actual como un concentrador de todo tipo de fuentes de informacion, permite una iteraccion con el usuario final (lector) que puede interactuar con la noticia y con el resto de lectores. Esto permitiría por ejemplo extrarer datos muy concretos de noticias con determinadas etiquetas como por ejemplo politica y realizar perfiles de tipo de lectores o predecir que clases de noticias se valoran mas de un medio con respecto a otro.
-
-Como ejemplo, de los datos obtenidos mediante nuestra aplicacion de web scrapping se podria extraer la siguiente informacion:
-* ¿Cual es la tematica mas/menos valorada de noticias?
-* ¿Cual es la tematica que mas hace interactuar al usuario? 
-* ¿Cual atrae mas al usuario? ¿Cual tiene mas clicks?
-* ¿Alguna de las fuentes esta mejor valorada que otra simplemente por el hecho de ser quien es? ¿Alguna menos?
-* ¿Hay alguna correlacion entre cierto contenido y el numero de votos/clicks (analisis del lenguaje natural)?
+Como ejemplo, de los datos obtenidos mediante nuestra aplicación de web scrapping se podría extraer la siguiente información:
+* ¿Cuál es la temática más/menos valorada de noticias?
+* ¿Cuál es la temática que más hace interactuar al usuario? 
+* ¿Cual atrae más al usuario? ¿Cual tiene más clicks?
+* ¿Alguna de las fuentes esta mejor valorada que otra simplemente por el hecho de ser quién es? ¿Alguna menos?
+* ¿Hay alguna correlación entre cierto contenido y el número de votos/clicks (análisis del lenguaje natural)?
 
 ## 8. Licencia
 
