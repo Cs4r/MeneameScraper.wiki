@@ -48,18 +48,18 @@ Finalmente podemos hacer un análisis de la diferencia en tiempo entre cuando la
 
 El dataset que se da como ejemplo contiene 150 instancias de noticias de las cuales se han extraido los siguientes campos (tal y como se explica en el punto 3):
 
-•	Title: Titulo de la noticia (String)
-•	Paragraph: Parrafo donde se resume la noticia (String)	
-•	Tags: tags separados por comas (,) relacionados con la noticia (String)	
-•	Votes: Número absoluto de votos positivos de la noticia (Integer)
-•	down-votes: Número absoluto de votos negativos de la noticia (Integer)
-•	clicks: Número absoluto de clicks hacia la noticia (Integer)
-•	comments: Número absoluto de comentarios en la noticia (Integer)	
-•	sent-date: Fecha de envío de la noticia por el colaborador (String)
-•	pub-date: Fecha de publicación de la noticia (String)	
-•	category: etiqueta única indicando la categoría de la noticia (String)
-•	karma: numero de karma acumulado por la noticia en relación a las personas que han votado (Integer)
-•	source: Fuente de la noticia (String)
+* Title: Titulo de la noticia (String)
+* Paragraph: Parrafo donde se resume la noticia (String)	
+* Tags: tags separados por comas (,) relacionados con la noticia (String)	
+* Votes: Número absoluto de votos positivos de la noticia (Integer)
+* down-votes: Número absoluto de votos negativos de la noticia (Integer)
+* clicks: Número absoluto de clicks hacia la noticia (Integer)
+* comments: Número absoluto de comentarios en la noticia (Integer)	
+* sent-date: Fecha de envío de la noticia por el colaborador (String)
+* pub-date: Fecha de publicación de la noticia (String)	
+* category: etiqueta única indicando la categoría de la noticia (String)
+* karma: numero de karma acumulado por la noticia en relación a las personas que han votado (Integer)
+* source: Fuente de la noticia (String)
 
 Para ello se han listado todas las URLs de las noticias comprendidas en las fechas dadas como atributo (17-10-2020 y 20-10-2020) y de cada una de ella se ha obtenido su contenido mediante web scraping.
 
