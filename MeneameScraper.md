@@ -31,6 +31,13 @@ De la portada de Menéame se han extraído una serie de noticias, en las que cad
 
 Cada uno de los ítems anteriores se corresponde con una columna para cada noticia presente en el dataset.
 
+## 4. Representacion Gráfica
+
+La siguientes imagenes muestran los valores mas caracteristicos de un dataset generado con MeneameScraper conteniendo 150 noticias extraidas entre las fechas 2020-10-17 y 2020-10-20. Se recuerda al lector que los graficos pueden ser obtenidos directamente con el programa usando la opcion "-g".
+
+Comenzamos mostrando los histogramas de los atributos numericos de nuestro dataset de ejemplo.
+![](C:\Users\Dani\OneDrive - Universitat Oberta de Catalunya\UOC\TCVD\PRA\Numericos.png)
+
 ## 8. Licencia
 
 La licencia que hemos escogido es la [Creative Commons BY-NC-SA 4](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es_ES). Entre otras, por que:
