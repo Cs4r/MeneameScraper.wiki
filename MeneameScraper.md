@@ -91,6 +91,8 @@ La licencia que hemos escogido es la [Creative Commons BY-NC-SA 4](https://creat
 
 ## 10. Dataset en formato CSV en Zenodo
 
+* https://zenodo.org/record/4122041
+
 ## 11. Contribuciones
 
 | Contribuciones| Firma |
