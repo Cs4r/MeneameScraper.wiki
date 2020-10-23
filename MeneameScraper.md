@@ -63,6 +63,19 @@ El dataset que se da como ejemplo contiene 150 instancias de noticias de las cua
 
 Para ello se han listado todas las URLs de las noticias comprendidas en las fechas dadas como atributo (17-10-2020 y 20-10-2020) y de cada una de ella se ha obtenido su contenido mediante web scraping.
 
+## 6. Agradecimientos
+
+## 7. Inspiración
+
+El analisis de los datos de una pagina tan conocida como Meneame.net puede proveer de un flujo constante de informacion y conocimiento sobre como la sociedad acepta o rechaza ciertas noticias, Meneame.net además de contener todo tipo de noticias y actual como un concentrador de todo tipo de fuentes de informacion, permite una iteraccion con el usuario final (lector) que puede interactuar con la noticia y con el resto de lectores. Esto permitiria por ejemplo extrarer datos muy concretos de noticias con determinadas etiquetas como por ejemplo politica.
+
+De los datos que se pueden obtener mediante nuestra aplicacion de web scrapping se podria extraer la siguiente informacion:
+* ¿Cual es la tematica mas/menos valorada de noticias?
+* ¿Cual es la tematica que mas hace interactuar al usuario? 
+* ¿Cual atrae mas al usuario? ¿Cual tiene mas clicks?
+* ¿Alguna de las fuentes esta mejor valorada que otra simplemente por el hecho de ser quien es? ¿Alguna menos?
+* ¿Hay alguna correlacion entre cierto contenido y el numero de votos/clicks (analisis del lenguaje natural)?
+
 ## 8. Licencia
 
 La licencia que hemos escogido es la [Creative Commons BY-NC-SA 4](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es_ES). Entre otras, por que:
