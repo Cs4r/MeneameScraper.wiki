@@ -48,10 +48,10 @@ Finalmente, podemos hacer un análisis de la diferencia en tiempo entre cuando l
 
 El dataset que se da como ejemplo contiene 150 instancias de noticias de las cuales se han extraido los siguientes campos (tal y como se explica en el punto 3):
 
-* Title: Titulo de la noticia (String)
-* Paragraph: Parrafo donde se resume la noticia (String)	
-* Tags: tags separados por comas (,) relacionados con la noticia (String)	
-* Votes: Número absoluto de votos positivos de la noticia (Integer)
+* title: Titulo de la noticia (String)
+* paragraph: Parrafo donde se resume la noticia (String)	
+* tags: tags separados por comas (,) relacionados con la noticia (String)	
+* votes: Número absoluto de votos positivos de la noticia (Integer)
 * down-votes: Número absoluto de votos negativos de la noticia (Integer)
 * clicks: Número absoluto de clicks hacia la noticia (Integer)
 * comments: Número absoluto de comentarios en la noticia (Integer)	
