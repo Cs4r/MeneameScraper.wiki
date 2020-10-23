@@ -88,3 +88,13 @@ La licencia que hemos escogido es la [Creative Commons BY-NC-SA 4](https://creat
 
 * César Aguilera Padilla
 * Daniel Velasco Torre
+
+## 10. Dataset en formato CSV en Zenodo
+
+## 11. Contribuciones
+
+| Contribuciones| Firma |
+| ------------- | ------------- |
+| Investigación previa  | C.A.P y D.V.T  |
+| Desarrollo de código  | C.A.P y D.V.T  |
+| Redacción de las respuestas  | C.A.P y D.V.T  |
